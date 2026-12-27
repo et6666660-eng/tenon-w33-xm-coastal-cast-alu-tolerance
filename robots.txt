@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://et6666660-eng.github.io/tenon-w33-xm-coastal-cast-alu-tolerance/sitemap.xml
